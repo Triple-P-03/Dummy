@@ -1,0 +1,23 @@
+# Normalize all text files to use LF line endings
+* text=auto eol=lf
+
+# Treat binary files properly
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+
+# Optional: enforce LF for specific file types
+*.js text eol=lf
+*.ts text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.env text eol=lf
+
+# Optional: ignore formatting for lock files
+package-lock.json -text

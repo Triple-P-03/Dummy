@@ -1,0 +1,31 @@
+# 🌐 Node.js dependencies
+node_modules/
+
+# 🔐 Environment variables
+.env
+
+# 🧪 Logs and debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# 📦 Build artifacts (if using Vite/React frontend)
+dist/
+build/
+
+# 🖼️ OS-specific files
+.DS_Store
+Thumbs.db
+
+# 🧪 Testing coverage
+coverage/
+
+# ⚙️ IDE/editor configs
+.vscode/
+.idea/
+
+# 🧼 Misc
+*.swp
+*.swo
